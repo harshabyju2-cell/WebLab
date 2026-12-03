@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TechnoHub</title>
+<style>
+*{margin:0;padding:0;box-sizing:boarder-box;}
+html{scroll-behavior: smooth;}
+body{font-family:arial;text-align:center;background:rgb(202, 244, 250);}
+header,footer{background:rgb(137, 250, 240);color:black;padding:15px}
+header{display:flex;justify-content:seperate-spacing;}
+nav a{color:rgb(30, 32, 58);margin:15px}
+section{padding:40px 20px;min-height:465px}
+#home{background:rgb(231, 207, 238)}
+#service{background:rgb(171, 242, 247)}
+#contact{background:rgb(245, 245, 199)}
+#about{background:rgb(207, 236, 207)}
+.grid{display:grid;grid:template-coloumn(repeat(3,1fr));gap:15px}
+.box{padding:15px;background:rgb(104, 197, 240)}
+button{padding:15px;border:0;margin:15px;background:blue}
+img{max-width:100%}
+</style>
+</head>
+<body>
+<header>
+    <h2>Services</h2>
+    <nav a>
+        <a href="home.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+    </header>
+    <section id="services">
+        <h2>Our Services </h2>
+        <div class="grid">
+            <div class="box">Technical Correction</div>
+            <div class="box">Web Development</div>
+            <div class="box">App Development</div>
+        </div>
+    </section>
+    <footer>
+        <p>email:info@gmail.com</p>
+    </footer>
+</body>
+</html>
